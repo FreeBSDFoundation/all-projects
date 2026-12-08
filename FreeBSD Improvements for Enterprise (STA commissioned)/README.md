@@ -8,12 +8,13 @@
 | Funding Status | Approved on October 9, 2026 |
 | Program Sponsor | Ed Maste |
 | Program Manager | Anne Dickison |
+| Program Dates | 09 October 2026 - 31 January 2027 |
 | Objectives | - Upstream FreeBSD support in OpenJDK. Expand bhyve virtualization capabilities. <br /> - Develop production-quality pkgbase deployment and upgrade support. <br /> - Add FreeBSD networking support to Netavark.<br /> -  Research and develop an SBOM solution for FreeBSD.<br /> -  Develop automated and advanced developer tooling.<br /> -  Improve FreeBSD Ports and Package infrastructure.<br /> -  Develop production-quality secure boot support.<br /> -  Develop next-boot and rescue environment support |
 | Organization goals | The proposed work addresses fundamental challenges threatening the longevity and independence of FreeBSD and open digital infrastructure in general. The proposed work addresses gaps in areas including virtualization, containers, system upgrades and recovery, Secure Boot, software supply-chain information, package infrastructure, and Java support.  Some of these gaps require users to create their own patches, tools, or workarounds, adding cost and complexity. The work will explore possible approaches, build and test new solutions, and integrate them upstream where appropriate. This improves interoperability and expands where FreeBSD can be a practical option. |
 
 # Quick Links
 
-* FreeBSD Foundation’s project launch blog  (TBC)
+* [FreeBSD Foundation’s project launch blog](https://freebsdfoundation.org/blog/sovereign-tech-agency-commissions-additional-464160-e-of-freebsd-improvements-for-enterprise/)
 * [Monthly updates](https://github.com/FreeBSDFoundation/all-projects/tree/main/FreeBSD%20Improvements%20for%20Enterprise%20(STA%20commissioned)/Updates)
 * Sovereign Tech Agency’s project launch announcement (TBC)
 
